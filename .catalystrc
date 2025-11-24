@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "50340000000014052",
+      "name": "Zoho-Integration-Node",
+      "domain": {
+        "id": "10111455507",
+        "name": "zoho-integration-node-906860219.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "906860219",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
